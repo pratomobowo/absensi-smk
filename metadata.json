@@ -1,0 +1,10 @@
+{
+  "name": "Absensi Sekolah Mobile",
+  "description": "Aplikasi absensi sekolah berbasis mobile dengan pemindaian QR Code dan notifikasi instan ke orang tua siswa.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
